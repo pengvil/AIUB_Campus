@@ -95,7 +95,7 @@ g++ aiub_campus.cpp -o aiub_campus.exe -lfreeglut -lopengl32 -lglu32 -lwinmm
 
 Ensure that `plane.wav` is present in the working directory for aeroplane sound playback.
 
-## Suggested Repository Structure
+## Repository Structure
 
 ```text
 AIUB-Campus/
